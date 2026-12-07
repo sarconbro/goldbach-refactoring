@@ -1,6 +1,6 @@
 # Goldbach Refactoring
 
-Refactoring exercise from the Masterschool Python bootcamp: a messy script that
+Refactoring exercise from my training at MSIT (Master School Institute of Technology): a messy script that
 checks Goldbach's conjecture, rewritten following PEP 8 and split into small,
 well-named functions.
 
